@@ -1,4 +1,4 @@
-# SQL Analytique pour le Reporting Métier
+﻿# SQL Analytique pour le Reporting Métier
 
 > **Produire des KPIs fiables depuis une base de données relationnelle**
 
@@ -114,9 +114,9 @@ Migration PostgreSQL. Intégration Power BI. Automatisation via dbt.
 
 ---
 
-## Auteur
+## Contributors
 
-**Emmanuel TSAGUE** — Data Scientist / Data Analyst
+**TSAGUE Emmanuel** — Data Scientist / Data Analyst
 Domaine : Data Analysis · Business Intelligence · SQL
 GitHub : [TSAGUE25](https://github.com/TSAGUE25)
 
