@@ -1,43 +1,13 @@
 ﻿# CAS D'USAGE 4 — SQL Analytique pour le Reporting Métier
 ## Produire des indicateurs métier fiables à partir d'une base de données relationnelle
 
-> **Auteur :** Emmanuel TSAGUE — Data Scientist / Data Analyst  
+> **Auteur :** TSAGUE EMMANUEL — Data Scientist / Data Analyst  
 > **Domaine :** Data Analysis, Business Intelligence, Pilotage par les indicateurs  
 > **Repository GitHub :** `sql-analytics-business-reporting`  
 > **Statut :** Portfolio — données simulées  
 > **Date :** Juin 2026
 
 ---
-
-## TABLE DES MATIÈRES
-
-1. Titre et résumé exécutif
-2. Contexte métier
-3. Pourquoi ce sujet existe dans l'organisation
-4. Problème métier formulé comme défi opérationnel
-5. Objectifs du projet
-6. Données utilisées
-7. Préparation des données
-8. Méthodes, requêtes et outils
-9. Démarche étape par étape
-10. Métriques utilisées
-11. Résultats attendus (simulés)
-12. Valeur métier
-13. Limites du projet
-14. Améliorations possibles
-15. Architecture GitHub recommandée
-16. README GitHub complet
-17. Version courte pour CV
-18. Version orale pour entretien
-19. Version portfolio longue
-20. Post LinkedIn professionnel
-21. Questions d'entretien avec réponses
-22. Compétences démontrées
-23. Tableau Compétence / Preuve / Valeur / Phrase CV
-24. Conseils pour publier sur GitHub
-
----
-
 ## 1. TITRE ET RÉSUMÉ EXÉCUTIF
 
 ### Titre complet
@@ -58,7 +28,6 @@ Une organisation dispose de données relationnelles — clients, contrats, vente
 - Zéro erreur de doublon ou d'incohérence détectée grâce aux contrôles SQL intégrés
 
 ---
-
 ## 2. CONTEXTE MÉTIER
 
 ### Qui est concerné ?
@@ -85,7 +54,6 @@ Dans la plupart des organisations, les données sont stockées dans des bases de
 Le problème universel est le suivant : les données existent, mais produire un indicateur fiable nécessite de joindre plusieurs tables, filtrer les bons enregistrements, gérer les doublons, traiter les valeurs nulles et agréger correctement. Sans démarche rigoureuse, les chiffres du reporting varient selon qui les calcule et comment.
 
 ---
-
 ## 3. POURQUOI CE SUJET EXISTE DANS L'ORGANISATION
 
 ### La réponse directe
@@ -104,7 +72,6 @@ Ce sujet existe parce que **"tout le monde a des données, mais personne n'a les
 | **Accès restreint** | Seuls les techniciens savent interroger la base | Les métiers attendent toujours |
 
 ---
-
 ## 4. PROBLÈME MÉTIER FORMULÉ COMME DÉFI OPÉRATIONNEL
 
 ### Le problème principal
@@ -126,7 +93,6 @@ Ce sujet existe parce que **"tout le monde a des données, mais personne n'a les
 6. **Défi de l'automatisation** : Comment passer d'une requête ad hoc à un pipeline de reporting automatisé ?
 
 ---
-
 ## 5. OBJECTIFS DU PROJET
 
 ### Objectif principal
@@ -145,7 +111,6 @@ Construire une bibliothèque de requêtes SQL analytiques documentées, testées
 | **Former** | Produire un guide SQL pédagogique réutilisable | Documentation GitHub |
 
 ---
-
 ## 6. DONNÉES UTILISÉES
 
 ### Schéma de la base de données simulée
@@ -245,7 +210,6 @@ Construire une bibliothèque de requêtes SQL analytiques documentées, testées
 > **Jointure multiplicative (cartesian product) :** erreur fréquente en SQL où une jointure mal formulée multiplie les lignes. Par exemple, si un client a 3 contrats et que la jointure est mal écrite, chaque ligne client peut être répétée 3 fois, gonflant artificiellement tous les totaux.
 
 ---
-
 ## 7. PRÉPARATION DES DONNÉES
 
 ### Création de la base simulée (SQLite)
@@ -385,7 +349,6 @@ print(df_test)
 ```
 
 ---
-
 ## 8. MÉTHODES, REQUÊTES ET OUTILS
 
 ### A. Les fondamentaux — SELECT, WHERE, GROUP BY
@@ -731,7 +694,6 @@ LIMIT 20;
 ```
 
 ---
-
 ## 9. DÉMARCHE ÉTAPE PAR ÉTAPE
 
 ### Vue d'ensemble
@@ -860,7 +822,6 @@ Documenter chaque requête avec :
 - Les résultats attendus
 
 ---
-
 ## 10. MÉTRIQUES UTILISÉES
 
 ### Les 12 indicateurs métier clés
@@ -893,7 +854,6 @@ Documenter chaque requête avec :
 | **Reproductibilité** | Même résultat à chaque exécution sur les mêmes données | 100 % |
 
 ---
-
 ## 11. RÉSULTATS ATTENDUS (SIMULÉS)
 
 > **Rappel :** tous les chiffres ci-dessous sont **hypothétiques et simulés**. Ils illustrent le type de résultats d'un projet réel sans représenter aucune organisation.
@@ -933,7 +893,6 @@ Documenter chaque requête avec :
 *Interprétation : la rétention s'améliore chaque année, signe d'une meilleure qualité d'acquisition.*
 
 ---
-
 ## 12. VALEUR MÉTIER
 
 ### Ce que le projet apporte concrètement
@@ -950,7 +909,6 @@ Documenter chaque requête avec :
 | **Formation** | Chaque nouvel analyste repart de zéro | Bibliothèque SQL réutilisable | Capitalisation des connaissances |
 
 ---
-
 ## 13. LIMITES DU PROJET
 
 | Limite | Description | Impact | Mitigation |
@@ -966,7 +924,6 @@ Documenter chaque requête avec :
 > **Index SQL :** mécanisme qui accélère les recherches dans une table, similaire à l'index d'un livre. Sans index, SQL lit toutes les lignes. Avec un index sur `id_client`, il va directement aux bonnes lignes.
 
 ---
-
 ## 14. AMÉLIORATIONS POSSIBLES
 
 | Amélioration | Description | Difficulté | Impact |
@@ -987,7 +944,6 @@ Documenter chaque requête avec :
 > **BigQuery :** entrepôt de données cloud de Google, capable d'analyser des milliards de lignes en quelques secondes. Adapté aux grands volumes de données.
 
 ---
-
 ## 15. ARCHITECTURE GITHUB RECOMMANDÉE
 
 ### Nom du dépôt
@@ -1074,369 +1030,6 @@ sql-analytics-business-reporting/
 | `dashboards/` | Démontrer la compétence Power BI | Données sensibles intégrées dans le .pbix |
 
 ---
-
-## 16. README GITHUB COMPLET
-
-```markdown
-# SQL Analytics — Business Reporting
-## Produire des indicateurs métier fiables depuis une base de données
-
-[![SQL](https://img.shields.io/badge/SQL-SQLite%20%7C%20PostgreSQL-blue)](https://sqlite.org)
-[![Python](https://img.shields.io/badge/Python-3.9+-green)](https://python.org)
-[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)](https://powerbi.microsoft.com)
-[![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
-
-> **Auteur :** Emmanuel TSAGUE — Data Analyst / Data Scientist  
-> **Domaine :** Business Intelligence, Reporting, Pilotage opérationnel  
-> **Données :** Simulées — aucune donnée réelle ou confidentielle
-
----
-
-## Contexte
-
-Dans la plupart des organisations, des données existent dans des bases relationnelles 
-(ERP, CRM, GMAO, facturation), mais le reporting est produit manuellement, lentement,
-et de façon incohérente. Ce projet propose une bibliothèque SQL analytique documentée 
-pour produire des KPI métier fiables, reproductibles et automatisables.
-
----
-
-## Problème métier
-
-> "Trois analystes, trois chiffres de CA différents. Le reporting prend 4 heures et 
-> personne n'est sûr de quel filtre appliquer."
-
-**Ce projet répond à ces questions :**
-- Quel est le CA réel des contrats actifs par région ?
-- Quels clients ont des impayés et pour quel montant ?
-- Quelle est la rétention par cohorte d'entrée ?
-- Comment a évolué le CA mois par mois sur 12 mois glissants ?
-- Quels clients sont en risque de churn ?
-
----
-
-## Base de données
-
-| Table | Description | Lignes (simulées) |
-|-------|-------------|------------------|
-| `clients` | Clients avec région et segment | 500 |
-| `contrats` | Contrats avec montant et statut | 800 |
-| `paiements` | Paiements avec statut et montant | ~3 200 |
-| `interventions` | Actions et interventions associées | ~2 400 |
-
-> Toutes les données sont **entièrement simulées** à des fins pédagogiques.
-
----
-
-## Requêtes disponibles
-
-| Dossier | Requêtes |
-|---------|----------|
-| `sql/01_controles_qualite/` | Détection doublons, dates incohérentes, orphelins |
-| `sql/02_indicateurs_base/` | CA, clients actifs, contrats, segments |
-| `sql/03_indicateurs_avances/` | Impayés, fonctions fenêtres, classements |
-| `sql/04_cohortes/` | Rétention, churn mensuel |
-| `sql/05_reporting_final/` | Vues analytiques pour Power BI |
-
----
-
-## Concepts SQL démontrés
-
-| Concept | Requête illustrant |
-|---------|-------------------|
-| `SELECT / WHERE / GROUP BY / HAVING` | kpi_portefeuille.sql |
-| `INNER JOIN / LEFT JOIN` | ca_par_region.sql |
-| `CTE (WITH)` | taux_impayes.sql |
-| `Window Functions (RANK, LAG, SUM OVER)` | evolution_mensuelle.sql, classement.sql |
-| `Cohortes` | retention_par_annee.sql |
-| `Contrôles qualité` | check_doublons.sql, check_dates.sql |
-| `Vues (VIEW)` | vue_reporting_client.sql |
-
----
-
-## Résultats (hypothétiques — simulés)
-
-- 12 KPI métier calculés et documentés
-- Temps de reporting : de 4 h manuelles à 15 min automatisées (estimé)
-- 0 doublon détecté grâce aux contrôles intégrés
-- Dashboard Power BI connecté à la vue SQL
-
----
-
-## Installation
-
-```bash
-git clone https://github.com/emmanuel-tsague/sql-analytics-business-reporting.git
-cd sql-analytics-business-reporting
-pip install -r requirements.txt
-
-# Générer la base de données simulée
-python data_sample/create_sample_data.py
-```
-
----
-
-## Utilisation
-
-```python
-import sqlite3
-import pandas as pd
-
-conn = sqlite3.connect("data_sample/business_analytics.db")
-
-# Exécuter une requête
-df = pd.read_sql_query(
-    open("sql/02_indicateurs_base/ca_par_region.sql").read(), conn
-)
-print(df)
-```
-
-Ou directement dans SQLite :
-```bash
-sqlite3 data_sample/business_analytics.db
-.read sql/02_indicateurs_base/ca_par_region.sql
-```
-
----
-
-## Limites
-
-- Base SQLite locale — à migrer vers PostgreSQL pour la production
-- Données simulées non représentatives d'un contexte réel
-- Pas de temps réel (actualisation manuelle ou planifiée)
-
----
-
-## Prochaines améliorations
-
-- [ ] Migration vers PostgreSQL avec indexation
-- [ ] Connexion Power BI directe (pas via CSV)
-- [ ] Tests automatiques des requêtes avec dbt
-- [ ] API FastAPI pour exposer les KPI
-- [ ] Alertes automatiques sur seuils
-
----
-
-## Avertissement
-
-> Les données utilisées dans ce projet sont **entièrement simulées**.
-> Elles ne représentent aucune organisation réelle, aucun client réel 
-> et aucune donnée confidentielle.
-
----
-
-## Licence
-
-MIT License — voir [LICENSE](LICENSE)
-
----
-
-*Portfolio Data Science — Emmanuel TSAGUE*
-```
-
----
-
-## 17. VERSION COURTE POUR CV
-
-### Phrase CV Data Analyst (complète)
-
-> Construction d'une bibliothèque SQL analytique pour produire des indicateurs métier fiables : SELECT / WHERE / GROUP BY / HAVING, jointures multi-tables, CTE structurées, fonctions fenêtres (RANK, LAG, SUM OVER), analyse de cohortes, contrôles qualité intégrés, vues analytiques et connexion Power BI — SQLite, PostgreSQL, Python.
-
-### Phrase CV Data Analyst (condensée — 1 ligne)
-
-> SQL analytique : KPI métier, CTE, fonctions fenêtres, cohortes, contrôles qualité, vues SQL, dashboard Power BI.
-
-### Bloc "Projets" du CV
-
-```
-PROJET — SQL Analytique pour le Reporting Métier | Portfolio Data | 2025-2026
-─────────────────────────────────────────────────────────────────────────────
-• Bibliothèque SQL de 20+ requêtes documentées pour produire des KPI métier fiables
-• Jointures multi-tables (clients, contrats, paiements, interventions)
-• CTE structurées pour la lisibilité et la maintenabilité des requêtes complexes
-• Fonctions fenêtres : RANK, LAG, glissements 12 mois, part de marché dynamique
-• Analyse de cohortes : rétention par année d'entrée, taux de churn
-• Contrôles qualité SQL intégrés : doublons, dates, cohérence CA
-• Vues analytiques connectées à Power BI pour le reporting automatisé
-• Outils : SQL (SQLite / PostgreSQL), Python, pandas, Power BI
-```
-
----
-
-## 18. VERSION ORALE POUR ENTRETIEN
-
-### Script de réponse (2-3 minutes)
-
-> **Question posée :** "Pouvez-vous me parler d'un projet SQL analytique ?"
-
----
-
-**[30 secondes — Contexte]**
-
-"J'ai construit une bibliothèque SQL analytique complète pour un cas d'usage de reporting métier. Le contexte : une organisation disposait de données dans plusieurs tables — clients, contrats, paiements, interventions — mais produisait son reporting à la main, lentement, avec des chiffres souvent incohérents entre analystes."
-
-**[40 secondes — Démarche et méthodes]**
-
-"J'ai structuré la démarche en plusieurs niveaux. D'abord, des contrôles qualité SQL pour détecter les doublons, les dates incohérentes et les jointures mal formées. Ensuite, des requêtes progressives : du SELECT / GROUP BY de base jusqu'aux CTE structurées pour les indicateurs complexes, et les fonctions fenêtres pour les analyses temporelles — glissements sur 12 mois, comparaison N-1, classements par région."
-
-**[30 secondes — SQL avancé]**
-
-"Ce qui m'a permis de montrer le SQL analytique avancé, c'est notamment les fonctions LAG pour les comparaisons N-1, RANK OVER PARTITION pour classer les clients au sein de chaque région, et les CTE pour décomposer les requêtes complexes en étapes lisibles. J'ai aussi fait une analyse de cohortes pour mesurer la rétention par année d'entrée."
-
-**[30 secondes — Résultats et valeur]**
-
-"Le résultat final est une bibliothèque de 20 requêtes documentées, des vues analytiques connectées à Power BI, et une réduction estimée du temps de production du reporting de 4 heures à 15 minutes."
-
-**[20 secondes — Limites]**
-
-"Les limites : la base SQLite locale n'est pas adaptée à la production. L'amélioration principale serait la migration vers PostgreSQL avec indexation, et l'utilisation de dbt pour versionner et tester les transformations SQL."
-
----
-
-### Phrases clés à retenir
-
-- "Les CTE, c'est du SQL lisible et maintenable — comme des fonctions bien nommées en Python."
-- "Les fonctions fenêtres permettent de calculer des indicateurs contextuels sans GROUP BY qui écrase les lignes."
-- "Sans contrôles qualité SQL intégrés, n'importe quel doublon dans la source gonfle le CA."
-- "La jointure multiplicative est l'erreur SQL la plus fréquente et la plus coûteuse en termes de confiance dans les données."
-
----
-
-## 19. VERSION PORTFOLIO LONGUE
-
-### Fiche projet complète
-
----
-
-#### RÉSUMÉ EXÉCUTIF
-
-Ce projet construit une bibliothèque SQL analytique professionnelle pour produire des indicateurs métier fiables à partir d'une base de données relationnelle simulée (clients, contrats, paiements, interventions). Il démontre une progression complète : du SELECT basique aux fonctions fenêtres avancées, en passant par les CTE structurées, l'analyse de cohortes et les contrôles qualité intégrés. Le livrable final est un pipeline SQL connecté à Power BI pour un reporting automatisé.
-
----
-
-#### COMPÉTENCES SQL DÉMONTRÉES
-
-**Niveau 1 — Fondamentaux**
-`SELECT` `WHERE` `GROUP BY` `HAVING` `ORDER BY` `DISTINCT` `CASE WHEN`
-
-**Niveau 2 — Jointures**
-`INNER JOIN` `LEFT JOIN` Détection d'orphelins Produit cartésien évité
-
-**Niveau 3 — SQL Avancé**
-`WITH (CTE)` Requêtes imbriquées Sous-requêtes corrélées
-
-**Niveau 4 — Fonctions Fenêtres**
-`RANK()` `DENSE_RANK()` `ROW_NUMBER()` `LAG()` `LEAD()` `SUM() OVER` `PARTITION BY`
-
-**Niveau 5 — Analytique**
-Cohortes Rétention Churn Glissement 12 mois Part de marché dynamique
-
-**Niveau 6 — Industrialisation**
-Vues (VIEW) Contrôles qualité Documentation Export Python/Power BI
-
----
-
-#### TRANSFÉRABILITÉ
-
-| Contexte | Application directe |
-|---------|---------------------|
-| **EDF / Enedis** | Contrats clients, consommations, interventions réseau, facturation |
-| **Banque / Finance** | Comptes, transactions, crédits, scoring, conformité |
-| **Collectivité** | Bons de travaux, interventions, budgets par service |
-| **E-commerce** | Commandes, paniers, LTV client, rétention |
-| **Industrie** | Ordres de fabrication, délais, taux de service, qualité |
-| **Santé** | Patients, actes, remboursements, délais de prise en charge |
-
----
-
-## 20. POST LINKEDIN PROFESSIONNEL
-
----
-
-**SQL analytique : la compétence Data la plus sous-estimée**
-
-Dans beaucoup d'équipes, le reporting mensuel prend 3 à 4 heures.
-Trois analystes produisent trois chiffres de CA différents.
-Et personne ne sait exactement quel filtre a été appliqué.
-
-Ce n'est pas un problème de données. C'est un problème de méthode SQL.
-
-J'ai construit un cas d'usage complet de SQL analytique sur une base relationnelle simulée : clients, contrats, paiements, interventions.
-
-**Ce que ce projet démontre :**
-
-1. Les contrôles qualité SQL — avant de calculer un KPI, vérifier les doublons, les jointures multiplicatives, les dates incohérentes. Un reporting fiable commence par des données vérifiées.
-
-2. Les CTE (WITH) — décomposer une requête complexe en étapes nommées et lisibles. Le SQL devient aussi structuré que du Python.
-
-3. Les fonctions fenêtres — RANK OVER PARTITION, LAG pour les comparaisons N-1, SUM OVER pour les glissements. Ces fonctions permettent des analyses temporelles impossibles avec GROUP BY seul.
-
-4. L'analyse de cohortes — mesurer la rétention par année d'entrée, suivre le churn dans le temps.
-
-5. Les vues analytiques — une requête complexe enregistrée sous un nom simple, directement consommable par Power BI.
-
-**Résultat simulé :** de 4 heures de reporting manuel à 15 minutes de pipeline automatisé.
-
-SQL n'est pas "juste" une compétence de base. Bien maîtrisé, c'est un outil de pilotage opérationnel puissant.
-
----
-
-`#SQL` `#DataAnalytics` `#BusinessIntelligence` `#PowerBI` `#DataAnalyst` `#Reporting` `#SQLAnalytique` `#DataScience` `#KPI`
-
----
-
-## 21. QUESTIONS D'ENTRETIEN AVEC RÉPONSES
-
-### SQL technique
-
-**Q1 : Quelle est la différence entre WHERE et HAVING ?**
-
-> WHERE filtre les lignes AVANT l'agrégation. HAVING filtre les résultats APRÈS l'agrégation. Exemple : `WHERE statut = 'Actif'` filtre les lignes avant de compter. `HAVING COUNT(*) > 10` filtre après le GROUP BY. On ne peut pas utiliser WHERE sur une colonne calculée (alias), mais on peut utiliser HAVING.
-
-**Q2 : Quelle est la différence entre INNER JOIN et LEFT JOIN ?**
-
-> INNER JOIN retourne uniquement les lignes qui ont une correspondance dans les deux tables. LEFT JOIN retourne toutes les lignes de la table de gauche, même si elles n'ont pas de correspondance à droite (les colonnes de droite seront NULL). Dans un contexte d'audit, on utilise LEFT JOIN + WHERE IS NULL pour trouver les "orphelins" : par exemple, les clients sans contrat.
-
-**Q3 : Qu'est-ce qu'une CTE et pourquoi l'utiliser plutôt qu'une sous-requête ?**
-
-> Une CTE (avec `WITH nom AS (...)`) est une requête temporaire nommée, définie avant la requête principale. Elle a trois avantages sur la sous-requête imbriquée : lisibilité (le code se lit de haut en bas comme un texte), réutilisabilité (on peut référencer la même CTE plusieurs fois dans la requête principale), et testabilité (on peut tester chaque CTE indépendamment).
-
-**Q4 : Expliquez la jointure multiplicative et comment la détecter.**
-
-> La jointure multiplicative arrive quand une table est jointe à une autre qui a plusieurs lignes correspondantes, sans agrégation préalable. Exemple : si un client a 5 contrats et qu'on joint clients à contrats sans GROUP BY, chaque ligne client est répétée 5 fois. Résultat : le CA est multiplié par 5. Pour détecter, comparer le nombre de lignes avant et après la JOIN avec `COUNT(*)`.
-
-**Q5 : Qu'est-ce qu'une fonction fenêtre ? Donnez un exemple.**
-
-> Une fonction fenêtre effectue un calcul sur un groupe de lignes sans réduire le nombre de lignes comme GROUP BY. Elle utilise `OVER (PARTITION BY ... ORDER BY ...)`. Exemple : `RANK() OVER (PARTITION BY region ORDER BY ca DESC)` attribue un rang à chaque client au sein de sa région, du plus grand CA au plus petit, sans perdre les autres colonnes du client.
-
-**Q6 : Comment calculer la variation d'un mois sur l'autre en SQL ?**
-
-> Avec la fonction LAG. `LAG(ca_mensuel, 1) OVER (ORDER BY mois)` retourne le CA du mois précédent pour chaque ligne. La variation est alors `ca_mensuel - LAG(ca_mensuel, 1) OVER (ORDER BY mois)`. Pour la variation en pourcentage : `(ca_mensuel - LAG(...)) / LAG(...) * 100`.
-
-**Q7 : Qu'est-ce qu'une vue SQL et quand l'utiliser ?**
-
-> Une vue est une requête enregistrée dans la base de données sous un nom, accessible comme une table. On l'utilise quand : une requête complexe est utilisée fréquemment, on veut simplifier l'accès pour les utilisateurs non-techniciens (Power BI), ou on veut définir une couche "sémantique" entre la base brute et les utilisateurs. La vue ne stocke pas les données, elle exécute la requête à chaque appel.
-
-**Q8 : Comment faire une analyse de cohortes en SQL ?**
-
-> On extrait d'abord la "cohorte" de chaque entité — par exemple l'année d'entrée du client : `STRFTIME('%Y', date_creation)`. Ensuite, on joint avec le statut actuel pour compter combien sont encore actifs. Enfin, on divise pour obtenir un taux de rétention. L'analyse de cohortes répond à : "Sur 100 clients entrés en 2022, combien sont encore actifs aujourd'hui ?"
-
-### Questions métier SQL
-
-**Q9 : Comment garantir qu'un KPI SQL est fiable ?**
-
-> En quatre étapes : (1) définir précisément le périmètre dans le dictionnaire de données — qu'est-ce qu'un "client actif" exactement ? (2) écrire les contrôles qualité avant le calcul — doublons, NULL, dates incohérentes ; (3) comparer le résultat SQL avec une source de référence connue ; (4) versionner les requêtes sur GitHub pour que le calcul soit traçable et reproductible.
-
-**Q10 : Comment connecter vos résultats SQL à Power BI ?**
-
-> Trois méthodes : (1) export CSV via Python (`pd.read_sql().to_csv()`), que Power BI importe — simple mais non actualisé automatiquement ; (2) connexion directe Power BI → base de données SQL (PostgreSQL, SQL Server, BigQuery) pour une actualisation automatique ; (3) utiliser Power Query dans Power BI pour écrire les transformations SQL directement dans l'outil.
-
-**Q11 : Qu'est-ce que le taux de churn et comment le calculer en SQL ?**
-
-> Le taux de churn mesure la proportion de clients perdus sur une période. En SQL : `COUNT(clients résiliés sur la période) / COUNT(clients en début de période) × 100`. La définition précise importe : "résilié" peut signifier statut = 'Résilié', ou date_resiliation dans la période, ou absence de paiement depuis N mois. Le choix de la définition doit être documenté.
-
----
-
 ## 22. COMPÉTENCES DÉMONTRÉES
 
 | Compétence | Preuve dans le projet | Valeur pour l'entreprise | Phrase CV |
@@ -1453,128 +1046,21 @@ SQL n'est pas "juste" une compétence de base. Bien maîtrisé, c'est un outil d
 | **Documentation** | Dictionnaire KPI, README | Capitalisation, onboarding | "Documentation métier des indicateurs SQL" |
 | **GitHub** | Bibliothèque versionnée | Traçabilité, collaboration | "Bibliothèque SQL versionnée sur GitHub" |
 | **Communication** | Fiche portfolio, entretien | Lien technique / métier | "Vulgarisation des analyses SQL aux parties prenantes" |
+---
+
+## Contact & Liens
+
+**TSAGUE EMMANUEL** - Data Scientist
+
+| | |
+|---|---|
+| Email | [emmatsague@yahoo.fr](mailto:emmatsague@yahoo.fr) |
+| GitHub | [github.com/TSAGUE25](https://github.com/TSAGUE25) |
+| Formation | Datascientest 2024 |
+| Experience | EDF MAD EDVANCE |
+| Domaines | Machine Learning - Data Analysis - Energie |
 
 ---
 
-## 23. TABLEAU COMPÉTENCE / PREUVE / VALEUR / PHRASE CV
-
-(Voir section 22 ci-dessus — tableau complet)
-
-### Résumé condensé
-
-```
-COMPÉTENCES CLÉS DÉMONTRÉES — SQL ANALYTIQUE
-──────────────────────────────────────────────────────────────────────
-SQL         : SELECT · WHERE · GROUP BY · HAVING · DISTINCT · CASE WHEN
-Jointures   : INNER JOIN · LEFT JOIN · Détection orphelins
-SQL Avancé  : WITH (CTE) · Sous-requêtes · Requêtes structurées
-Fenêtres    : RANK · DENSE_RANK · LAG · LEAD · SUM OVER · PARTITION BY
-Analytique  : Cohortes · Rétention · Churn · Glissement 12 mois
-Qualité     : Contrôles doublons · Dates · Cohérence · Jointure multiplicative
-Vues        : VIEW analytiques pour Power BI
-Outils      : SQLite · PostgreSQL · Python · pandas · Power BI
-Professionnel: GitHub · Documentation · Dictionnaire KPI
-```
-
----
-
-## 24. CONSEILS POUR PUBLIER SUR GITHUB
-
-### Checklist avant publication
-
-- [ ] **Fichiers SQL séparés** : une requête = un fichier `.sql` nommé de manière explicite
-- [ ] **Headers SQL standardisés** : chaque fichier commence par un commentaire décrivant l'objectif, les tables utilisées et les filtres appliqués
-- [ ] **Base simulée scriptée** : le script `create_sample_data.py` permet de recréer la base sans données réelles
-- [ ] **README complet** : titre, contexte, tables, requêtes disponibles, installation, utilisation
-- [ ] **Dictionnaire de données** : `docs/dictionnaire_donnees.md` définit chaque table et colonne
-- [ ] **Définition des KPI** : `docs/definition_kpi.md` précise la définition métier de chaque indicateur
-- [ ] **requirements.txt** : inclure pandas, sqlite3 (standard Python), jupyter
-- [ ] **.gitignore** : exclure les bases `.db` volumineuses si nécessaire
-- [ ] **Aucune donnée réelle** : vérifier que la base simulée ne contient aucune donnée réelle
-- [ ] **Notebooks nettoyés** : exécuter Kernel > Restart & Run All avant le commit
-
-### Format standard pour les fichiers SQL
-
-```sql
--- ═══════════════════════════════════════════════════════════════════
--- FICHIER    : ca_par_region.sql
--- OBJECTIF   : Chiffre d'affaires annuel des contrats actifs par région
--- TABLES     : clients (c), contrats (co)
--- FILTRES    : co.statut = 'Actif' uniquement
--- RÉSULTAT   : 1 ligne par région, triée par CA décroissant
--- AUTEUR     : Emmanuel TSAGUE
--- ═══════════════════════════════════════════════════════════════════
-
-SELECT
-    c.region,
-    COUNT(DISTINCT co.id_contrat)    AS nb_contrats_actifs,
-    ROUND(SUM(co.montant_annuel), 2) AS ca_annuel_eur,
-    ROUND(AVG(co.montant_annuel), 2) AS panier_moyen_eur
-FROM clients c
-INNER JOIN contrats co ON c.id_client = co.id_client
-WHERE co.statut = 'Actif'
-GROUP BY c.region
-ORDER BY ca_annuel_eur DESC;
-```
-
-### Contenu du `requirements.txt`
-
-```
-pandas>=2.0.0
-numpy>=1.24.0
-matplotlib>=3.7.0
-seaborn>=0.12.0
-jupyter>=1.0.0
-# sqlite3 est inclus dans Python standard — pas besoin de l'ajouter
-```
-
-### Mots anglais GitHub traduits
-
-| Terme anglais | Traduction | Explication |
-|--------------|-----------|-------------|
-| `repository` | Dépôt | Espace de stockage du projet sur GitHub |
-| `README` | Fichier LISEZ-MOI | Page d'accueil du projet sur GitHub |
-| `commit` | Validation | Enregistrement d'une modification dans l'historique |
-| `push` | Envoi | Envoyer les commits locaux vers GitHub |
-| `branch` | Branche | Version parallèle pour travailler sans modifier le code principal |
-| `pull request` | Demande de fusion | Demande d'intégrer une branche dans la branche principale |
-| `issues` | Tickets | Liste des problèmes ou améliorations à traiter |
-| `fork` | Fourche | Copie personnelle d'un projet public pour le modifier |
-
----
-
-## ANNEXE — ENCADRÉS DE SYNTHÈSE
-
----
-
-> **À retenir — La règle d'or du SQL analytique**
-> Avant d'écrire une requête, répondre à trois questions : (1) Quel est le grain attendu (une ligne par client ? par mois ? par région ?) (2) Quels filtres s'appliquent (contrats actifs seulement ? période précise ?) (3) Y a-t-il un risque de doublon ou de jointure multiplicative ? Ces trois questions évitent 80 % des erreurs.
-
----
-
-> **Erreur fréquente — La jointure qui gonfle le CA**
-> Joindre `clients` à `contrats` sans GROUP BY ou sans DISTINCT donne une ligne par contrat pour chaque client. Si un client a 5 contrats, sa ligne est répétée 5 fois. Quand on additionne ensuite un champ de la table clients (ex : score), on l'additionne 5 fois. Toujours vérifier `COUNT(*)` avant et après une jointure.
-
----
-
-> **Décision métier rendue possible — Un seul chiffre de CA**
-> Sans ce projet, trois analystes peuvent calculer trois CA différents selon leurs filtres. Avec une vue SQL documentée et versionnée sur GitHub, il existe une seule définition du CA actif, partagée par toute l'organisation, traçable dans le code, et actualisable automatiquement dans Power BI.
-
----
-
-> **Pourquoi ce choix technique ? — CTE plutôt que sous-requêtes imbriquées**
-> Une sous-requête imbriquée `SELECT ... FROM (SELECT ... FROM (SELECT ...))` est difficile à lire, à tester et à maintenir. Une CTE `WITH etape1 AS (...), etape2 AS (...) SELECT ...` est lisible de haut en bas, testable étape par étape, et réutilisable dans la même requête. En SQL analytique, les CTE sont la marque d'un code professionnel.
-
----
-
-> **À retenir — SQL + Python = le duo du Data Analyst**
-> SQL extrait et transforme les données dans la base. Python les analyse, les visualise et les exporte. La bonne pratique : faire le maximum dans SQL (filtres, jointures, agrégations) pour ne ramener à Python que les données déjà préparées. Moins de données à manipuler en Python = code plus rapide et plus propre.
-
----
-
-*Fin du document — Emmanuel TSAGUE — Portfolio Data Science — SQL Analytique*
-
----
-
-**Mots-clés pour le référencement :**  
-SQL analytique, SQL avancé, CTE, WITH, fonctions fenêtres, RANK, LAG, PARTITION BY, jointures SQL, GROUP BY, HAVING, analyse de cohortes, rétention, churn, KPI, reporting, Power BI, Python, pandas, SQLite, PostgreSQL, Data Analyst, portfolio, Emmanuel TSAGUE
+> Toutes les donnees de ce depot sont simulees et anonymisees.  
+> Aucune donnee reelle ou confidentielle n'est presente.
